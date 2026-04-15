@@ -1,0 +1,23 @@
+{
+  "overview": "A Spotify-inspired music sharing platform where users can upload, discover, and enjoy music. Features a dark theme, music player, likes, comments, search, user profiles, and an admin panel.",
+  "features": [
+    "User signup and login with Internet Identity",
+    "Upload MP3s with title, artist, and thumbnail",
+    "Music player with play/pause and progress bar",
+    "Home page with latest songs and real-time search",
+    "Like and comment system",
+    "User profile pages showing uploads and stats",
+    "Admin panel for song moderation",
+    "Responsive dark theme design (Spotify-inspired)"
+  ],
+  "category": "entertainment",
+  "tags": [
+    "music",
+    "sharing",
+    "player",
+    "social",
+    "dark-theme",
+    "upload"
+  ],
+  "last_updated": "2026-04-15T01:29:14.991Z"
+}
